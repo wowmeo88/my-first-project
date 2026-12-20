@@ -3,3 +3,5 @@ Hello!
 I am learning GitHub.
 This is my first project.
 My goal is to become an IT specialist.
+I am studying information technology.
+I want to learn programming.
